@@ -5,7 +5,7 @@ Sources: Admin GraphQL (43 pages, 5 shop policies, menus, URL redirects, shop ad
 
 ## 1. Summary
 - **Pages checked:** 43 `/pages/*` (36 published) and 5 policies, plus the theme footer and menus.
-- **Issues by severity:** Critical 3 · High 9 · Medium 11 · Low 6 (29 fixes).
+- **Issues by severity:** Critical 3 · High 9 · Medium 16 · Low 1 (29 fix rows, plus Low notes).
 - **Top 3 fixes:**
   1. INFO-001: the sitewide footer "About Us" link points to `cigarseurope-eu.myshopify.com`.
   2. INFO-003: `/pages/data-sharing-opt-out` (the "Your Privacy Choices" page linked twice from the Privacy policy and from the footer menu) is unpublished and returns 404.
